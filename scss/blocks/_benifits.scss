@@ -8,7 +8,7 @@
 .benifits__list {
     display: flex;
     flex-direction: column;
-    
+
     list-style: none;
     padding: 0;
     margin: 0;
@@ -111,6 +111,7 @@
 }
 
 .benifits__text {
+    font-family: "Lexend Deca";
     font-size: 15px;
     line-height: 25px;
     color: $dim-grey;
@@ -127,10 +128,10 @@
         align-items: center;
     }
 
-   .benifits__item {
+    .benifits__item {
         flex-direction: column-reverse;
         text-align: center;
-    
+
 
         &:nth-child(even) {
             flex-direction: column-reverse;
@@ -142,7 +143,7 @@
 
     }
 
-   .benifits__content {
+    .benifits__content {
         max-width: 573px;
         margin: 0 auto;
     }
@@ -157,26 +158,26 @@
         left: -500px;
     }
 
- 
+
 }
 
 
 @media only screen and (max-width: 768px) {
-   .benifits {
+    .benifits {
         align-items: center;
     }
 
-   .benifits__item {
+    .benifits__item {
         align-items: center;
 
     }
 
-   .benifits__img {
+    .benifits__img {
         width: 311px;
         height: 311px;
     }
 
-   .benifits__title {
+    .benifits__title {
         font-size: 32px;
         line-height: 32px;
         letter-spacing: -1.43px;

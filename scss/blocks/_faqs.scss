@@ -44,14 +44,21 @@
 
 }
 
-.faqs__input:checked ~ .faqs__answer {
+.faqs__input:checked~.faqs__answer {
     display: block;
 }
 
 .faqs__answer {
     display: none;
     margin-top: 24px;
+    font-family: "Lexend Deca";
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 25px;
+    letter-spacing: 0px;
+
 }
+
 @media only screen and (max-width: 1010px) {
     .faqs {
         margin: 100px 0;
