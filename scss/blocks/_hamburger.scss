@@ -1,0 +1,26 @@
+.hamburger {
+    display: none;
+    width: 32px;
+    height: 32px;
+    background-color: $snow;
+    border: none;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 18px;
+    cursor: pointer;
+}
+
+.hamburger--opened {
+    background-image: url('../img/open.png');
+}
+
+.hamburger--closed {
+    background-image: url('../img/close.png');
+}
+
+@media only screen and (max-width: 450px) {
+    .hamburger {
+        display: inline-block;
+
+    }
+}

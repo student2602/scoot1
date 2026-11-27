@@ -1,0 +1,126 @@
+.intro {
+    margin-top: 97px;
+    padding: 153px 0;
+    background-image: url(../../img/intro.png);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    background-color: rgba(47, 59, 89, 1);
+    color: $snow;
+}
+
+.intro__content {
+    max-width: 500px;
+}
+
+.intro__slogan {
+    font-family: Space Mono;
+    font-weight: 700;
+    font-size: 56px;
+    margin-bottom: 40px;
+    line-height: 56px;
+    letter-spacing: -2.5px;
+
+}
+
+.intro__text {
+    position: relative;
+    padding-left: 95px;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 25px;
+    letter-spacing: 0px;
+
+    &::before {
+        position: absolute;
+        width: 202px;
+        height: 15px;
+        top: 48px;
+        right: calc(100% - 70px);
+        background-color: $yellow;
+        content: ' ';
+
+    }
+
+    &::after {
+        position: absolute;
+        width: 447px;
+        height: 138px;
+        top: 48px;
+        right: -100%;
+        content: ' ';
+        background-image: url(../../img/intro-after.png);
+    }
+
+}
+
+.get__scootin {
+    font-family: Space Mono;
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 25px;
+    letter-spacing: 0px;
+    text-align: center;
+    margin-top: 52px;
+    display: inline-block;
+    width: max-content;
+    padding: 17.5px 65px;
+    background-color: $yellow;
+    color: $snow;
+    font-size: 16px;
+    font-weight: 700;
+    border-radius: none;
+    text-decoration: none;
+    &:hover {
+        background-color: transparent;
+        color: $yellow;
+    }
+   
+}
+@media only screen and (max-width: 1010px) {
+    .intro {
+        width: 100%;
+        min-height: 650px;
+        height: auto;
+        padding: 137px 0;
+        background-position: center;
+        background-size: cover;
+    }
+
+    .intro__content {
+        max-width: 573px;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    .intro__text {
+        padding-left: 0;
+
+        &::before {
+            display: none;
+        }
+
+        &::after {
+            top: auto;
+            right: auto;
+            left: -50%;
+            bottom: -140px;
+        }
+    }
+}
+
+@media only screen and (max-width: 550px) {
+    .intro {
+        min-height: 650px;
+        padding: 115px 0;
+    }
+
+    .intro__slogan {
+        font-size: 40px;
+        line-height: 40px;
+    }
+
+    .intro__text {
+        padding: 0;
+    }
+}

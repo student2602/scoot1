@@ -1,0 +1,226 @@
+.telemetry {
+    padding: 100px 0;
+    overflow: hidden;
+
+}
+
+
+.telemetry__list {
+    display: flex;
+    flex-direction: column;
+    gap: 160px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+}
+
+.telemetry__item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 155px;
+    position: relative;
+
+    &::after {
+        position: absolute;
+        width: 445px;
+        height: 445px;
+        background-color: #E5ECF4;
+        content: '';
+        top: 0;
+        border-radius: 50%;
+        left: calc(100% + 64px);
+    }
+
+    &:nth-child(even) {
+        flex-direction: row-reverse;
+
+        &::after {
+            top: 0;
+            left: auto;
+            right: calc(100% + 64px);
+        }
+    }
+}
+
+.telemetry__item:nth-child(1) .telemetry__content {
+    position: relative;
+
+    &::after {
+        position: absolute;
+        content: ' ';
+        width: 740.06px;
+        height: 150.44px;
+        top: 235px;
+        left: 580px;
+        background-image: url(../../img/big-arrow.png);
+        background-repeat: no-repeat;
+        background-size: contain;
+        pointer-events: none;
+        z-index: 5;
+    }
+}
+
+.telemetry__item:nth-child(2) .telemetry__content {
+    position: relative;
+
+    &::after {
+        position: absolute;
+        content: ' ';
+        width: 735px;
+        height: 138px;
+        top: 0;
+        left: -1160px;
+        background-image: url(../../img/benifits-before.png);
+        background-repeat: no-repeat;
+        background-size: contain;
+        pointer-events: none;
+        z-index: 5;
+    }
+}
+
+.telemetry__item:nth-child(3) .telemetry__content {
+    position: relative;
+
+    &::after {
+        position: absolute;
+        content: ' ';
+        width: 735px;
+        height: 138px;
+        top: 90px;
+        left: 920px;
+        background-image: url(../../img/benifits-after.png);
+        background-repeat: no-repeat;
+        background-size: contain;
+        pointer-events: none;
+        z-index: 5;
+    }
+}
+
+.telemetry__img {
+    width: 445px;
+    height: 445px;
+    border-radius: 50%;
+    object-fit: cover;
+
+
+
+}
+
+.telemetry__content {
+    max-width: 445px;
+
+}
+
+.telemetry__title {
+    font-family: 'Space Mono', monospace;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 48px;
+    letter-spacing: -2.14px;
+    color: $dark-navy;
+    margin-bottom: 24px;
+}
+
+.telemetry__text {
+    font-size: 15px;
+    line-height: 25px;
+    color: $dim-grey;
+}
+
+@media only screen and (max-width: 1024px) {
+    .telemetry__list {
+        gap: 120px;
+    }
+
+    .telemetry__item {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 56px;
+
+        &:nth-child(even) {
+            flex-direction: column-reverse;
+        }
+
+        &::after {
+            left: calc(50% + 280px);
+        }
+
+        &:nth-child(even)::after {
+            right: calc(50% + 280px);
+        }
+    }
+
+    .telemetry__content {
+        max-width: 573px;
+        margin: 0 auto;
+    }
+
+    .telemetry__item:nth-child(1) .telemetry__content::after {
+        top: -195px;
+        left: -130px;
+    }
+
+    .telemetry__item:nth-child(2) .telemetry__content::after {
+        top: -500px;
+        left: -500px;
+    }
+
+    .telemetry__item:nth-child(3) .telemetry__content::after {
+        top: -420px;
+        left: 160px;
+    }
+}
+
+
+@media only screen and (max-width: 768px) {
+    .telemetry {
+        padding: 72px 0;
+    }
+
+    .telemetry__item {
+        gap: 40px;
+        align-items: center;
+
+        &::after,
+        &:nth-child(even)::after {
+            display: none;
+        }
+    }
+
+    .telemetry__img {
+        width: 311px;
+        height: 311px;
+    }
+
+    .telemetry__title {
+        font-size: 32px;
+        line-height: 32px;
+        letter-spacing: -1.43px;
+        margin-bottom: 32px;
+    }
+
+    .telemetry__item:nth-child(1) .telemetry__content::after {
+        width: 500px;
+        top: -140px;
+        left: 0;
+    }
+
+    .telemetry__item:nth-child(2) .telemetry__content::after {
+        width: 450px;
+        top: -350px;
+        left: -250px;
+    }
+
+    .telemetry__item:nth-child(3) .telemetry__content::after {
+        width: 450px;
+        top: -280px;
+        left: 100px;
+    }
+}
